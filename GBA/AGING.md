@@ -16,6 +16,10 @@ Requirements:
 
 My result ROM hack mod of AGB Aging Cartridge Version 7.0 is finally completed: [AGB_CHECKER_MartinEesmaa-MODv70](patches/AGB_CHECKER_MartinEesmaa-MODv70.ips)
 
+Video: <https://www.youtube.com/watch?v=fv77-24sFDU>
+
+Also screenshot results: [GBA-aging](screenshots/GBA-aging)
+
 ## Modding
 
 You are welcome to mod the software aging by replacing text fonts, graphics, edit Mode background via tilemaps and map.
