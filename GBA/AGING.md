@@ -12,6 +12,10 @@ Requirements:
 - Raster/pixel graphics to edit: GIMP, YY.CHR-NET, Aseprite or any preffered raster graphics editor
 - GBA emulator: MesenCE (recommended), please note that almost all emulators of GBA may fail.
 
+## Result
+
+My result ROM hack mod of AGB Aging Cartridge Version 7.0 is finally completed: [AGB_CHECKER_MartinEesmaa-MODv70](patches/AGB_CHECKER_MartinEesmaa-MODv70.ips)
+
 ## Modding
 
 You are welcome to mod the software aging by replacing text fonts, graphics, edit Mode background via tilemaps and map.
